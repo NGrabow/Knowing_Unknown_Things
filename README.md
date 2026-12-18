@@ -1,7 +1,7 @@
 # KnUT: A Benchmark for Knowing Unknown Things in Multi-Modal Sensor Streams
 
 This repository contains the code to reproduce the results of the paper
-*"A Benchmark for Knowing Unknown Things in Multi-Modal Sensor Streams"* (KnUT).
+*"A Benchmark for Knowing Unknown Things in Multi-Modal Sensor Streams"* (KnUT) [KnUT](https://arxiv.org/abs/2612.25570).
 It covers the baselines for images and LiDAR, the tracking of out-of-distribution
 (OoD) objects, the evaluation protocol, and the tools we used to build the dataset.
 
