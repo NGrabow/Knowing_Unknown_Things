@@ -107,7 +107,7 @@ mkdir -p synboost_models && wget -qO- http://robotics.ethz.ch/~asl-datasets/Diss
 | Model | Download |
 |---|---|
 | EVA-CLIP backbone for VLTSeg | [EVA02_CLIP_L_psz14_s4B.pt](https://huggingface.co/QuanSun/EVA-CLIP/resolve/main/EVA02_CLIP_L_psz14_s4B.pt) |
-| VLTSeg fine-tuned on Cityscapes → KnUT | provided under [Finetuned_checkpoint.pt]() |
+| VLTSeg fine-tuned on Cityscapes → KnUT | provided under [Finetuned_checkpoint.pt](https://tubcloud.tu-berlin.de/s/BP4GB9zLTxncfFB) |
 
 ## Reproducing the results
 
